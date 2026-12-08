@@ -48,18 +48,25 @@ To start ProtoArc in the background when you log in, enable **Launch ProtoArc at
 | --- | --- |
 | Move one finger | Move the pointer |
 | Tap with one, two, or three fingers | Left, right, or middle click, respectively, when Tap to Click is enabled |
-| Press near the bottom edge | Left or right click, depending on the side. Press with two fingers above the button area to right-click |
-| Hold down the left side and move a second finger | Drag items or select text. The mouse button stays down until you release it |
+| Press near the bottom edge | Left or right click, depending on the side |
+| Press with two fingers close together above the button area | Right-click. Maximum finger spacing is adjustable in Gesture Thresholds |
+| Press and move one finger, or hold down the left side and move a second finger | Drag items or select text. The mouse button stays down until you release it |
 | Tap, then touch again and move | Drag when Tap to Click is enabled. Set the interval in Gesture Thresholds. Set it to 0 to turn off tap-to-drag |
 | Move two fingers | Scroll vertically or horizontally with momentum. Touch the trackpad again to stop the momentum |
-| Pinch with two fingers | Zoom content in apps that support this gesture |
+| Swipe right or left with two fingers in a browser | Go back or forward, respectively, in a supported browser when Swipe Between Pages is enabled |
+| Pinch or spread with two fingers | Zoom out or in, respectively, in apps that support this gesture |
+| Turn two fingers around each other | Rotate content in apps that support this gesture when Rotation is enabled |
+| Double-tap with two fingers | Smart Zoom in apps that support this gesture when Smart Zoom is enabled |
+| Swipe left with two fingers from the right edge | Open Notification Center when its gesture is enabled |
+| Swipe right with two fingers while Notification Center is open | Close Notification Center |
+| Move three fingers with Three-Finger Drag enabled | Drag items without pressing the trackpad |
 | Swipe left or right with three or four fingers | Switch desktops |
 | Swipe up or down with three or four fingers | Open Mission Control or show the current app’s windows, respectively |
 | Pinch or spread your thumb and three fingers | Show Apps or show the desktop, respectively |
 
 Three-finger drag, rotation, Smart Zoom, and Notification Center are off by default. You can enable or reset them in **Gestures** (`Жесты`). Enabling three-finger drag disables three-finger swipes for switching desktops and showing window overviews. Four-finger swipes have a separate setting.
 
-To use Smart Zoom, double-tap with two fingers. When Smart Zoom is on, a two-finger tap waits for a possible second tap before registering a right click. To open Notification Center, swipe left from the right edge with two fingers. Swipe right to close it. [macOS trackpad gestures](https://support.apple.com/en-gb/102482) · [Notification Center](https://support.apple.com/ru-ru/guide/mac-help/mchl2fb1258f/27/mac/27)
+When Smart Zoom is on, a two-finger tap waits for a possible second tap before registering a right click. [macOS trackpad gestures](https://support.apple.com/en-gb/102482) · [Notification Center](https://support.apple.com/ru-ru/guide/mac-help/mchl2fb1258f/27/mac/27)
 
 **Swipe Between Pages** (`Смахивание между страницами`) enables browser history navigation. Safari and Chrome receive smooth horizontal swipes. In Firefox, Edge, and Brave, a short history swipe is recognized by how far your fingers move on the trackpad, regardless of the scroll acceleration curve.
 
