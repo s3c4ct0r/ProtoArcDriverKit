@@ -1,0 +1,609 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<array>
+    <dict>
+        <key>key</key><string>tapToClick</string>
+        <key>title</key><string>Касание для нажатия</string>
+        <key>section</key><integer>0</integer>
+        <key>group</key><string>Нажатие и перетаскивание</string>
+        <key>type</key><string>toggle</string>
+        <key>default</key><true/>
+        <key>wire</key><integer>0</integer>
+        <key>detail</key><string>Один, два и три пальца выполняют левый, правый и средний клик.</string>
+    </dict>
+    <dict>
+        <key>key</key><string>threeFingerDrag</string>
+        <key>title</key><string>Перетаскивание тремя пальцами</string>
+        <key>section</key><integer>0</integer>
+        <key>group</key><string>Нажатие и перетаскивание</string>
+        <key>type</key><string>toggle</string>
+        <key>default</key><false/>
+        <key>wire</key><integer>1</integer>
+        <key>detail</key><string>На время перетаскивания смахивания тремя пальцами отключаются.</string>
+    </dict>
+    <dict>
+        <key>key</key><string>pageSwipes</string>
+        <key>title</key><string>Смахивание между страницами</string>
+        <key>section</key><integer>0</integer>
+        <key>group</key><string>Жесты двумя пальцами</string>
+        <key>type</key><string>toggle</string>
+        <key>default</key><true/>
+    </dict>
+    <dict>
+        <key>key</key><string>pinchToZoom</string>
+        <key>title</key><string>Масштабирование щипком</string>
+        <key>section</key><integer>0</integer>
+        <key>group</key><string>Жесты двумя пальцами</string>
+        <key>type</key><string>toggle</string>
+        <key>default</key><true/>
+        <key>wire</key><integer>2</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>twoFingerRotate</string>
+        <key>title</key><string>Поворот</string>
+        <key>section</key><integer>0</integer>
+        <key>group</key><string>Жесты двумя пальцами</string>
+        <key>type</key><string>toggle</string>
+        <key>default</key><false/>
+        <key>wire</key><integer>3</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>smartZoom</string>
+        <key>title</key><string>Смарт-масштабирование</string>
+        <key>section</key><integer>0</integer>
+        <key>group</key><string>Жесты двумя пальцами</string>
+        <key>type</key><string>toggle</string>
+        <key>default</key><false/>
+        <key>wire</key><integer>4</integer>
+        <key>detail</key><string>Дважды коснитесь трекпада двумя пальцами.</string>
+    </dict>
+    <dict>
+        <key>key</key><string>notificationCenter</string>
+        <key>title</key><string>Центр уведомлений</string>
+        <key>section</key><integer>0</integer>
+        <key>group</key><string>Жесты двумя пальцами</string>
+        <key>type</key><string>toggle</string>
+        <key>default</key><false/>
+        <key>wire</key><integer>5</integer>
+        <key>detail</key><string>Смахните двумя пальцами влево от правого края, чтобы открыть Центр, и вправо, чтобы закрыть.</string>
+    </dict>
+    <dict>
+        <key>key</key><string>threeFingerSwipes</string>
+        <key>title</key><string>Смахивание тремя пальцами</string>
+        <key>section</key><integer>0</integer>
+        <key>group</key><string>Системные жесты</string>
+        <key>type</key><string>toggle</string>
+        <key>default</key><true/>
+        <key>wire</key><integer>6</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>fourFingerSwipes</string>
+        <key>title</key><string>Смахивание четырьмя пальцами</string>
+        <key>section</key><integer>0</integer>
+        <key>group</key><string>Системные жесты</string>
+        <key>type</key><string>toggle</string>
+        <key>default</key><true/>
+        <key>wire</key><integer>7</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>fourFingerPinch</string>
+        <key>title</key><string>Приложения и показ рабочего стола</string>
+        <key>section</key><integer>0</integer>
+        <key>group</key><string>Системные жесты</string>
+        <key>type</key><string>toggle</string>
+        <key>default</key><true/>
+        <key>wire</key><integer>8</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>naturalScrolling</string>
+        <key>title</key><string>Естественная прокрутка</string>
+        <key>section</key><integer>1</integer>
+        <key>group</key><string>Прокрутка и инерция</string>
+        <key>type</key><string>toggle</string>
+        <key>default</key><true/>
+    </dict>
+    <dict>
+        <key>key</key><string>pointerSpeed</string>
+        <key>title</key><string>Скорость указателя</string>
+        <key>section</key><integer>1</integer>
+        <key>group</key><string>Указатель</string>
+        <key>type</key><string>number</string>
+        <key>default</key><integer>1</integer>
+        <key>min</key><real>0.4</real>
+        <key>max</key><integer>3</integer>
+        <key>step</key><real>0.1</real>
+        <key>unit</key><string>×</string>
+        <key>wire</key><integer>9</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>pointerThreshold</string>
+        <key>title</key><string>Порог движения указателя</string>
+        <key>section</key><integer>1</integer>
+        <key>group</key><string>Указатель</string>
+        <key>type</key><string>number</string>
+        <key>default</key><integer>0</integer>
+        <key>min</key><integer>0</integer>
+        <key>max</key><integer>3</integer>
+        <key>step</key><real>0.05</real>
+        <key>unit</key><string>мм</string>
+        <key>wire</key><integer>10</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>pointerMinGain</string>
+        <key>title</key><string>Чувствительность при медленном движении</string>
+        <key>section</key><integer>1</integer>
+        <key>group</key><string>Указатель</string>
+        <key>type</key><string>number</string>
+        <key>default</key><real>3.63</real>
+        <key>min</key><integer>1</integer>
+        <key>max</key><integer>15</integer>
+        <key>step</key><real>0.01</real>
+        <key>unit</key><string>пт/мм</string>
+        <key>wire</key><integer>11</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>pointerAccel</string>
+        <key>title</key><string>Ускорение указателя</string>
+        <key>section</key><integer>1</integer>
+        <key>group</key><string>Указатель</string>
+        <key>type</key><string>number</string>
+        <key>default</key><real>0.1</real>
+        <key>min</key><integer>0</integer>
+        <key>max</key><real>0.4</real>
+        <key>step</key><real>0.01</real>
+        <key>unit</key><string></string>
+        <key>wire</key><integer>12</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>pointerMaxGain</string>
+        <key>title</key><string>Максимальная чувствительность указателя</string>
+        <key>section</key><integer>1</integer>
+        <key>group</key><string>Указатель</string>
+        <key>type</key><string>number</string>
+        <key>default</key><integer>30</integer>
+        <key>min</key><integer>4</integer>
+        <key>max</key><integer>60</integer>
+        <key>step</key><integer>1</integer>
+        <key>unit</key><string>пт/мм</string>
+        <key>wire</key><integer>13</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>scrollSpeed</string>
+        <key>title</key><string>Скорость прокрутки</string>
+        <key>section</key><integer>1</integer>
+        <key>group</key><string>Прокрутка и инерция</string>
+        <key>type</key><string>number</string>
+        <key>default</key><integer>1</integer>
+        <key>min</key><real>0.4</real>
+        <key>max</key><integer>3</integer>
+        <key>step</key><real>0.1</real>
+        <key>unit</key><string>×</string>
+        <key>wire</key><integer>14</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>scrollMinGain</string>
+        <key>title</key><string>Чувствительность при медленной прокрутке</string>
+        <key>section</key><integer>1</integer>
+        <key>group</key><string>Прокрутка и инерция</string>
+        <key>type</key><string>number</string>
+        <key>default</key><real>3.5</real>
+        <key>min</key><integer>1</integer>
+        <key>max</key><integer>15</integer>
+        <key>step</key><real>0.1</real>
+        <key>unit</key><string>пт/мм</string>
+        <key>wire</key><integer>15</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>scrollAccel</string>
+        <key>title</key><string>Ускорение прокрутки</string>
+        <key>section</key><integer>1</integer>
+        <key>group</key><string>Прокрутка и инерция</string>
+        <key>type</key><string>number</string>
+        <key>default</key><real>0.05</real>
+        <key>min</key><integer>0</integer>
+        <key>max</key><real>0.4</real>
+        <key>step</key><real>0.01</real>
+        <key>unit</key><string></string>
+        <key>wire</key><integer>16</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>scrollMaxGain</string>
+        <key>title</key><string>Максимальная чувствительность прокрутки</string>
+        <key>section</key><integer>1</integer>
+        <key>group</key><string>Прокрутка и инерция</string>
+        <key>type</key><string>number</string>
+        <key>default</key><integer>22</integer>
+        <key>min</key><integer>4</integer>
+        <key>max</key><integer>60</integer>
+        <key>step</key><integer>1</integer>
+        <key>unit</key><string>пт/мм</string>
+        <key>wire</key><integer>17</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>momentumFriction</string>
+        <key>title</key><string>Замедление прокрутки по инерции</string>
+        <key>section</key><integer>1</integer>
+        <key>group</key><string>Прокрутка и инерция</string>
+        <key>type</key><string>number</string>
+        <key>default</key><integer>8</integer>
+        <key>min</key><integer>1</integer>
+        <key>max</key><integer>20</integer>
+        <key>step</key><real>0.5</real>
+        <key>unit</key><string>1/с</string>
+        <key>wire</key><integer>18</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>momentumMaxSpeed</string>
+        <key>title</key><string>Максимальная скорость прокрутки по инерции</string>
+        <key>section</key><integer>1</integer>
+        <key>group</key><string>Прокрутка и инерция</string>
+        <key>type</key><string>number</string>
+        <key>default</key><integer>1000</integer>
+        <key>min</key><integer>250</integer>
+        <key>max</key><integer>7000</integer>
+        <key>step</key><integer>50</integer>
+        <key>unit</key><string>пт/с</string>
+        <key>wire</key><integer>19</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>tapMaxTime</string>
+        <key>title</key><string>Предельная длительность касания</string>
+        <key>section</key><integer>2</integer>
+        <key>group</key><string>Нажатие и перетаскивание</string>
+        <key>type</key><string>number</string>
+        <key>default</key><real>0.22</real>
+        <key>min</key><real>0.08</real>
+        <key>max</key><real>0.6</real>
+        <key>step</key><real>0.01</real>
+        <key>unit</key><string>с</string>
+        <key>wire</key><integer>20</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>tapMaxTravel</string>
+        <key>title</key><string>Допустимое смещение при касании</string>
+        <key>section</key><integer>2</integer>
+        <key>group</key><string>Нажатие и перетаскивание</string>
+        <key>type</key><string>number</string>
+        <key>default</key><real>1.9</real>
+        <key>min</key><real>0.2</real>
+        <key>max</key><integer>6</integer>
+        <key>step</key><real>0.1</real>
+        <key>unit</key><string>мм</string>
+        <key>wire</key><integer>21</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>tapDragWindow</string>
+        <key>title</key><string>Время между касанием и перетаскиванием</string>
+        <key>section</key><integer>2</integer>
+        <key>group</key><string>Нажатие и перетаскивание</string>
+        <key>type</key><string>number</string>
+        <key>default</key><real>0.3</real>
+        <key>min</key><integer>0</integer>
+        <key>max</key><real>0.7</real>
+        <key>step</key><real>0.01</real>
+        <key>unit</key><string>с</string>
+        <key>wire</key><integer>22</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>tapDragStart</string>
+        <key>title</key><string>Смещение для перетаскивания после касания</string>
+        <key>section</key><integer>2</integer>
+        <key>group</key><string>Нажатие и перетаскивание</string>
+        <key>type</key><string>number</string>
+        <key>default</key><real>0.6</real>
+        <key>min</key><real>0.1</real>
+        <key>max</key><integer>4</integer>
+        <key>step</key><real>0.1</real>
+        <key>unit</key><string>мм</string>
+        <key>wire</key><integer>23</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>rightClickMaxSpread</string>
+        <key>title</key><string>Расстояние между пальцами для правого клика</string>
+        <key>section</key><integer>2</integer>
+        <key>group</key><string>Нажатие и перетаскивание</string>
+        <key>type</key><string>number</string>
+        <key>default</key><integer>160</integer>
+        <key>min</key><integer>5</integer>
+        <key>max</key><integer>160</integer>
+        <key>step</key><integer>1</integer>
+        <key>unit</key><string>мм</string>
+        <key>wire</key><integer>24</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>threeFingerDragStart</string>
+        <key>title</key><string>Порог начала перетаскивания тремя пальцами</string>
+        <key>section</key><integer>2</integer>
+        <key>group</key><string>Нажатие и перетаскивание</string>
+        <key>type</key><string>number</string>
+        <key>default</key><real>0.6</real>
+        <key>min</key><real>0.1</real>
+        <key>max</key><integer>6</integer>
+        <key>step</key><real>0.1</real>
+        <key>unit</key><string>мм</string>
+        <key>wire</key><integer>25</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>pinchStart</string>
+        <key>title</key><string>Порог начала щипка</string>
+        <key>section</key><integer>2</integer>
+        <key>group</key><string>Масштабирование и поворот</string>
+        <key>type</key><string>number</string>
+        <key>default</key><real>2.4</real>
+        <key>min</key><real>0.4</real>
+        <key>max</key><integer>12</integer>
+        <key>step</key><real>0.1</real>
+        <key>unit</key><string>мм</string>
+        <key>wire</key><integer>26</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>pinchGain</string>
+        <key>title</key><string>Скорость масштабирования</string>
+        <key>section</key><integer>2</integer>
+        <key>group</key><string>Масштабирование и поворот</string>
+        <key>type</key><string>number</string>
+        <key>default</key><integer>1</integer>
+        <key>min</key><real>0.3</real>
+        <key>max</key><integer>3</integer>
+        <key>step</key><real>0.1</real>
+        <key>unit</key><string>×</string>
+        <key>wire</key><integer>27</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>rotateStartAngle</string>
+        <key>title</key><string>Угол начала поворота</string>
+        <key>section</key><integer>2</integer>
+        <key>group</key><string>Масштабирование и поворот</string>
+        <key>type</key><string>number</string>
+        <key>default</key><integer>6</integer>
+        <key>min</key><integer>2</integer>
+        <key>max</key><integer>35</integer>
+        <key>step</key><integer>1</integer>
+        <key>unit</key><string>°</string>
+        <key>wire</key><integer>28</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>rotateStartTravel</string>
+        <key>title</key><string>Смещение для начала поворота</string>
+        <key>section</key><integer>2</integer>
+        <key>group</key><string>Масштабирование и поворот</string>
+        <key>type</key><string>number</string>
+        <key>default</key><integer>1</integer>
+        <key>min</key><real>0.2</real>
+        <key>max</key><integer>8</integer>
+        <key>step</key><real>0.1</real>
+        <key>unit</key><string>мм</string>
+        <key>wire</key><integer>29</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>smartZoomInterval</string>
+        <key>title</key><string>Интервал двойного касания для смарт-масштаба</string>
+        <key>section</key><integer>2</integer>
+        <key>group</key><string>Масштабирование и поворот</string>
+        <key>type</key><string>number</string>
+        <key>default</key><real>0.3</real>
+        <key>min</key><real>0.1</real>
+        <key>max</key><real>0.7</real>
+        <key>step</key><real>0.01</real>
+        <key>unit</key><string>с</string>
+        <key>wire</key><integer>30</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>smartZoomRadius</string>
+        <key>title</key><string>Расстояние между касаниями для смарт-масштаба</string>
+        <key>section</key><integer>2</integer>
+        <key>group</key><string>Масштабирование и поворот</string>
+        <key>type</key><string>number</string>
+        <key>default</key><integer>8</integer>
+        <key>min</key><integer>1</integer>
+        <key>max</key><integer>30</integer>
+        <key>step</key><real>0.5</real>
+        <key>unit</key><string>мм</string>
+        <key>wire</key><integer>31</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>swipeDistance</string>
+        <key>title</key><string>Длина смахивания для переключения</string>
+        <key>section</key><integer>2</integer>
+        <key>group</key><string>Смахивания</string>
+        <key>type</key><string>number</string>
+        <key>default</key><integer>13</integer>
+        <key>min</key><integer>3</integer>
+        <key>max</key><integer>40</integer>
+        <key>step</key><real>0.5</real>
+        <key>unit</key><string>мм</string>
+        <key>wire</key><integer>32</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>continuousSwipeStart</string>
+        <key>title</key><string>Порог начала плавного смахивания</string>
+        <key>section</key><integer>2</integer>
+        <key>group</key><string>Смахивания</string>
+        <key>type</key><string>number</string>
+        <key>default</key><real>1.6</real>
+        <key>min</key><real>0.4</real>
+        <key>max</key><integer>10</integer>
+        <key>step</key><real>0.1</real>
+        <key>unit</key><string>мм</string>
+        <key>wire</key><integer>33</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>horizontalFullTravel</string>
+        <key>title</key><string>Длина полного смахивания между рабочими столами</string>
+        <key>section</key><integer>2</integer>
+        <key>group</key><string>Смахивания</string>
+        <key>type</key><string>number</string>
+        <key>default</key><integer>45</integer>
+        <key>min</key><integer>10</integer>
+        <key>max</key><integer>90</integer>
+        <key>step</key><integer>1</integer>
+        <key>unit</key><string>мм</string>
+    </dict>
+    <dict>
+        <key>key</key><string>verticalFullTravel</string>
+        <key>title</key><string>Длина полного смахивания для Mission Control</string>
+        <key>section</key><integer>2</integer>
+        <key>group</key><string>Смахивания</string>
+        <key>type</key><string>number</string>
+        <key>default</key><integer>45</integer>
+        <key>min</key><integer>10</integer>
+        <key>max</key><integer>90</integer>
+        <key>step</key><integer>1</integer>
+        <key>unit</key><string>мм</string>
+    </dict>
+    <dict>
+        <key>key</key><string>fourthFingerWait</string>
+        <key>title</key><string>Время ожидания четвёртого пальца</string>
+        <key>section</key><integer>2</integer>
+        <key>group</key><string>Смахивания</string>
+        <key>type</key><string>number</string>
+        <key>default</key><integer>0</integer>
+        <key>min</key><integer>0</integer>
+        <key>max</key><real>0.25</real>
+        <key>step</key><real>0.01</real>
+        <key>unit</key><string>с</string>
+        <key>wire</key><integer>34</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>browserQuickDistance</string>
+        <key>title</key><string>Длина быстрого смахивания в браузере</string>
+        <key>section</key><integer>2</integer>
+        <key>group</key><string>Смахивания</string>
+        <key>type</key><string>number</string>
+        <key>default</key><integer>15</integer>
+        <key>min</key><integer>4</integer>
+        <key>max</key><integer>35</integer>
+        <key>step</key><real>0.5</real>
+        <key>unit</key><string>мм</string>
+    </dict>
+    <dict>
+        <key>key</key><string>browserQuickDuration</string>
+        <key>title</key><string>Предельное время быстрого смахивания в браузере</string>
+        <key>section</key><integer>2</integer>
+        <key>group</key><string>Смахивания</string>
+        <key>type</key><string>number</string>
+        <key>default</key><real>0.35</real>
+        <key>min</key><real>0.1</real>
+        <key>max</key><real>0.8</real>
+        <key>step</key><real>0.01</real>
+        <key>unit</key><string>с</string>
+    </dict>
+    <dict>
+        <key>key</key><string>fourFingerPinchStart</string>
+        <key>title</key><string>Порог щипка четырьмя пальцами</string>
+        <key>section</key><integer>2</integer>
+        <key>group</key><string>Сведение и разведение четырёх пальцев</string>
+        <key>type</key><string>number</string>
+        <key>default</key><real>1.3</real>
+        <key>min</key><real>0.4</real>
+        <key>max</key><integer>8</integer>
+        <key>step</key><real>0.1</real>
+        <key>unit</key><string>мм</string>
+        <key>wire</key><integer>35</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>fourFingerPinchTravel</string>
+        <key>title</key><string>Длина полного щипка четырьмя пальцами</string>
+        <key>section</key><integer>2</integer>
+        <key>group</key><string>Сведение и разведение четырёх пальцев</string>
+        <key>type</key><string>number</string>
+        <key>default</key><integer>8</integer>
+        <key>min</key><integer>3</integer>
+        <key>max</key><integer>30</integer>
+        <key>step</key><real>0.5</real>
+        <key>unit</key><string>мм</string>
+    </dict>
+    <dict>
+        <key>key</key><string>fourFingerCommit</string>
+        <key>title</key><string>Порог срабатывания при отпускании пальцев</string>
+        <key>section</key><integer>2</integer>
+        <key>group</key><string>Сведение и разведение четырёх пальцев</string>
+        <key>type</key><string>number</string>
+        <key>default</key><integer>3</integer>
+        <key>min</key><integer>1</integer>
+        <key>max</key><integer>15</integer>
+        <key>step</key><real>0.1</real>
+        <key>unit</key><string>мм</string>
+        <key>wire</key><integer>36</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>notificationEdgeWidth</string>
+        <key>title</key><string>Ширина зоны у правого края</string>
+        <key>section</key><integer>2</integer>
+        <key>group</key><string>Край трекпада и Bluetooth</string>
+        <key>type</key><string>number</string>
+        <key>default</key><integer>8</integer>
+        <key>min</key><integer>3</integer>
+        <key>max</key><integer>20</integer>
+        <key>step</key><integer>1</integer>
+        <key>unit</key><string>мм</string>
+        <key>wire</key><integer>37</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>notificationSwipeDistance</string>
+        <key>title</key><string>Длина смахивания для Центра уведомлений</string>
+        <key>section</key><integer>2</integer>
+        <key>group</key><string>Край трекпада и Bluetooth</string>
+        <key>type</key><string>number</string>
+        <key>default</key><integer>12</integer>
+        <key>min</key><integer>4</integer>
+        <key>max</key><integer>40</integer>
+        <key>step</key><integer>1</integer>
+        <key>unit</key><string>мм</string>
+        <key>wire</key><integer>38</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>notificationFingerTravel</string>
+        <key>title</key><string>Минимальное смещение каждого пальца у края</string>
+        <key>section</key><integer>2</integer>
+        <key>group</key><string>Край трекпада и Bluetooth</string>
+        <key>type</key><string>number</string>
+        <key>default</key><integer>5</integer>
+        <key>min</key><integer>1</integer>
+        <key>max</key><integer>20</integer>
+        <key>step</key><real>0.5</real>
+        <key>unit</key><string>мм</string>
+        <key>wire</key><integer>39</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>restingEdge</string>
+        <key>title</key><string>Ширина зоны защиты от касаний ладонью</string>
+        <key>section</key><integer>2</integer>
+        <key>group</key><string>Край трекпада и Bluetooth</string>
+        <key>type</key><string>number</string>
+        <key>default</key><integer>0</integer>
+        <key>min</key><integer>0</integer>
+        <key>max</key><integer>15</integer>
+        <key>step</key><real>0.5</real>
+        <key>unit</key><string>мм</string>
+        <key>wire</key><integer>40</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>restingEdgeRelease</string>
+        <key>title</key><string>Смещение для выхода из зоны ладони</string>
+        <key>section</key><integer>2</integer>
+        <key>group</key><string>Край трекпада и Bluetooth</string>
+        <key>type</key><string>number</string>
+        <key>default</key><integer>4</integer>
+        <key>min</key><integer>1</integer>
+        <key>max</key><integer>12</integer>
+        <key>step</key><real>0.5</real>
+        <key>unit</key><string>мм</string>
+        <key>wire</key><integer>41</integer>
+    </dict>
+    <dict>
+        <key>key</key><string>liftTimeout</string>
+        <key>title</key><string>Время ожидания данных о касании</string>
+        <key>section</key><integer>2</integer>
+        <key>group</key><string>Край трекпада и Bluetooth</string>
+        <key>type</key><string>number</string>
+        <key>default</key><real>0.5</real>
+        <key>min</key><real>0.15</real>
+        <key>max</key><real>1.5</real>
+        <key>step</key><real>0.05</real>
+        <key>unit</key><string>с</string>
+        <key>wire</key><integer>42</integer>
+    </dict>
+</array>
+</plist>

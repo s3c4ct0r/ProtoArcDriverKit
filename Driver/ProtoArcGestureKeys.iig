@@ -1,0 +1,21 @@
+#ifndef PROTOARC_GESTURE_KEYS_IIG
+#define PROTOARC_GESTURE_KEYS_IIG
+
+#include <HIDDriverKit/IOUserHIDDevice.iig>
+
+class ProtoArcGestureKeys : public IOUserHIDDevice
+{
+public:
+    kern_return_t sendGesture(uint64_t timestamp, uint8_t command) LOCALONLY;
+    kern_return_t releaseKeys(uint64_t timestamp) LOCALONLY;
+
+protected:
+    bool handleStart(IOService *provider) override LOCALONLY;
+    OSDictionary *newDeviceDescription() override LOCALONLY;
+    OSData *newReportDescriptor() override LOCALONLY;
+
+private:
+    kern_return_t sendReport(uint64_t timestamp, uint8_t buttons) LOCALONLY;
+};
+
+#endif

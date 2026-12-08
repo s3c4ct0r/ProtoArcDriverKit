@@ -1,0 +1,56 @@
+#ifndef PROTOARC_DRIVER_IIG
+#define PROTOARC_DRIVER_IIG
+
+#include <DriverKit/IOTimerDispatchSource.iig>
+#include <HIDDriverKit/IOUserHIDEventService.iig>
+
+class OSData;
+
+class ProtoArcDriver : public IOUserHIDEventService
+{
+public:
+    bool init() override;
+    void free() override;
+    kern_return_t Start(IOService *provider) override;
+    kern_return_t Stop(IOService *provider) override;
+    kern_return_t NewUserClient(uint32_t type, IOUserClient **userClient) override;
+    kern_return_t connectSpacesClient(const IOUserClient *client) LOCALONLY;
+    void disconnectSpacesClient(const IOUserClient *client) LOCALONLY;
+    kern_return_t pollSpacesGesture(const IOUserClient *client, uint64_t after,
+                                    uint64_t *scalars, bool includeScrollTravel,
+                                    bool notificationCenterVisible) LOCALONLY;
+    kern_return_t acknowledgeSpacesGesture(const IOUserClient *client, uint64_t generation,
+                                           bool handled) LOCALONLY;
+    kern_return_t enablePageScroll(const IOUserClient *client, bool enabled) LOCALONLY;
+    kern_return_t enableVerticalSwipe(const IOUserClient *client, bool enabled) LOCALONLY;
+    kern_return_t enablePinch(const IOUserClient *client, bool enabled) LOCALONLY;
+    kern_return_t enableFourFinger(const IOUserClient *client, bool enabled) LOCALONLY;
+    kern_return_t setGestureSettings(const IOUserClient *client, const OSData *data) LOCALONLY;
+    kern_return_t requestInputReinitialization(const IOUserClient *client) LOCALONLY;
+    kern_return_t enableDebugReports(const IOUserClient *client, bool enabled) LOCALONLY;
+
+protected:
+    bool handleStart(IOService *provider) override LOCALONLY;
+    void handleReport(uint64_t timestamp,
+                      uint8_t *report,
+                      uint32_t reportLength,
+                      IOHIDReportType type,
+                      uint32_t reportID) override LOCALONLY;
+
+private:
+    kern_return_t initializeGestureDevice() LOCALONLY;
+    kern_return_t initializeMomentumTimer() LOCALONLY;
+    void scheduleMomentumTick(uint64_t nowNs) LOCALONLY;
+    void sendScroll(uint64_t timestamp, int32_t horizontal, int32_t vertical, uint8_t phase,
+                    bool nativeAcceleration, int32_t travelX = 0, int32_t travelY = 0) LOCALONLY;
+    void endScrollMomentum(uint64_t timestamp) LOCALONLY;
+    void sendTap(uint64_t timestamp, uint32_t button) LOCALONLY;
+    void sendGestureShortcut(uint64_t timestamp, uint8_t command) LOCALONLY;
+    void cancelActiveInput(uint64_t timestamp, uint64_t nowNs) LOCALONLY;
+    void reinitializeInput() LOCALONLY;
+    void publishInputState(uint8_t state) LOCALONLY;
+    virtual void MomentumTimerOccurred(OSAction *action, uint64_t time)
+        TYPE(IOTimerDispatchSource::TimerOccurred);
+};
+
+#endif
